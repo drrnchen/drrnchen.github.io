@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Darren Chen — Mechanical Engineering Portfolio | University of Georgia</title>
+  <meta name="description" content="Mechanical Engineering Portfolio of Darren Chen (University of Georgia, CSWA Certified). Featured CAD, FEA, and fabrication projects including FSAE Headrest Assembly, Autonomous Delivery Rover, FSAE Firewall & Tub Integration, and Auxetic Suspension Drop Link.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23144B82'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='14' fill='%23CFE2F3'%3EDC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <!-- Top Header Banner & Contact Bar -->
+  <header class="site-header" id="site-header">
+    <div class="header-banner">
+      <div class="container header-banner-inner">
+        <div class="brand-block">
+          <h1 class="brand-name">DARREN CHEN</h1>
+          <p class="brand-subtitle">Mechanical Engineering Portfolio <span class="sep" aria-hidden="true">|</span> University of Georgia</p>
+        </div>
+        <a href="Darren_Chen_Portfolio.pdf" download="Darren_Chen_Portfolio.pdf" target="_blank" rel="noopener noreferrer" class="btn-download" id="download-pdf-btn">
+          <svg class="icon-download" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Download PDF</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="header-subbar">
+      <div class="container header-subbar-inner">
+        <div class="contact-strip" aria-label="Contact information and credentials">
+          <a href="mailto:darrenchen2007@gmail.com" class="contact-link" id="contact-email">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            darrenchen2007@gmail.com
+          </a>
+          <span class="meta-divider" aria-hidden="true">|</span>
+          <a href="https://www.linkedin.com/in/darrenchen-" target="_blank" rel="noopener noreferrer" class="contact-link" id="contact-linkedin">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+            LinkedIn
+          </a>
+          <span class="meta-divider" aria-hidden="true">|</span>
+          <span class="credential-text">B.S. Mechanical Engineering</span>
+          <span class="meta-divider" aria-hidden="true">|</span>
+          <span class="credential-text">CSWA Certified</span>
+        </div>
+
+        <nav class="quick-nav" aria-label="Jump to projects">
+          <a href="#project-01" class="nav-link">01 Headrest</a>
+          <a href="#project-02" class="nav-link">02 Rover</a>
+          <a href="#project-03" class="nav-link">03 Firewall &amp; Tub</a>
+          <a href="#project-04" class="nav-link">04 Auxetic Link</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+
+    <!-- Overview: Selected Projects -->
+    <section class="overview-section container" id="selected-projects" aria-labelledby="selected-projects-heading">
+      <div class="section-label-row">
+        <h2 class="section-kicker" id="selected-projects-heading">SELECTED PROJECTS</h2>
+        <p class="section-hint">Select any project to jump to CAD, FEA &amp; results</p>
+      </div>
+
+      <div class="overview-row">
+        <a href="#project-01" class="overview-card" id="card-project-01" style="--ar: 0.679;">
+          <div class="overview-thumb">
+            <img src="images/manufactured%20headrest.jpg" alt="Manufactured 5052-H36 aluminum FSAE headrest assembly" width="458" height="675" loading="eager">
+          </div>
+          <div class="overview-caption">
+            <h3 class="overview-title"><span class="proj-num">01</span><span class="proj-pipe">|</span> FSAE Headrest Assembly</h3>
+            <p class="overview-meta">UGA Motorsports &bull; CAD, FEA, &amp; Fab.</p>
+          </div>
+        </a>
+
+        <a href="#project-02" class="overview-card" id="card-project-02" style="--ar: 1.333;">
+          <div class="overview-thumb">
+            <img src="images/top%20down%20view%20rover.jpeg" alt="Final 3D-printed Autonomous Delivery Rover assembly" width="4284" height="3213" loading="eager">
+          </div>
+          <div class="overview-caption">
+            <h3 class="overview-title"><span class="proj-num">02</span><span class="proj-pipe">|</span> Autonomous Delivery Rover</h3>
+            <p class="overview-meta">MCHE 1940 &bull; 1st Place, $26.64</p>
+          </div>
+        </a>
+
+        <a href="#project-03" class="overview-card" id="card-project-03" style="--ar: 1.300;">
+          <div class="overview-thumb">
+            <img src="images/labeled%20cockpit%20assembly.png" alt="FSAE Firewall and Cockpit Tub CAD packaging assembly" width="1600" height="1231" loading="eager">
+          </div>
+          <div class="overview-caption">
+            <h3 class="overview-title"><span class="proj-num">03</span><span class="proj-pipe">|</span> FSAE Firewall &amp; Tub</h3>
+            <p class="overview-meta">UGA Motorsports &bull; 2027 Packaging</p>
+          </div>
+        </a>
+
+        <a href="#project-04" class="overview-card" id="card-project-04" style="--ar: 0.969;">
+          <div class="overview-thumb">
+            <img src="images/auxeticmech%20cross.png" alt="Auxetic suspension drop link cross-section views" width="630" height="650" loading="eager">
+          </div>
+          <div class="overview-caption">
+            <h3 class="overview-title"><span class="proj-num">04</span><span class="proj-pipe">|</span> Auxetic Suspension Link</h3>
+            <p class="overview-meta">UGAHacks CADathon &bull; 1st Place</p>
+          </div>
+        </a>
+      </div>
+
+      <!-- Technical Skills Box (matching Page 1 of PDF) -->
+      <section class="skills-box" id="technical-skills" aria-labelledby="skills-heading">
+        <h2 class="section-kicker" id="skills-heading">TECHNICAL SKILLS</h2>
+        <dl class="skills-list">
+          <div class="skill-row">
+            <dt>CAD &amp; Analysis:</dt>
+            <dd>SOLIDWORKS (CSWA), Ansys, AutoCAD, Static FEA</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Fabrication:</dt>
+            <dd>Waterjet Cutting, Sheet Metal Bending, 3D Printing, Laser Cutting</dd>
+          </div>
+          <div class="skill-row">
+            <dt>Controls &amp; Code:</dt>
+            <dd>MATLAB, Python, Arduino C++</dd>
+          </div>
+        </dl>
+      </section>
+    </section>
+
+    <!-- Project Sheets -->
+    <div class="projects-stack container">
+
+      <!-- Project 01 -->
+      <article class="project-sheet" id="project-01" aria-labelledby="project-01-title">
+        <header class="project-banner">
+          <div class="project-banner-left">
+            <span class="sheet-index">01</span>
+            <h2 class="project-title" id="project-01-title">FSAE HEADREST ASSEMBLY</h2>
+          </div>
+          <p class="project-role">UGA Motorsports <span class="sep" aria-hidden="true">|</span> Chassis Engineer</p>
+        </header>
+
+        <div class="project-body">
+          <div class="figure-row">
+            <figure class="tech-figure" style="--ar: 1.224;">
+              <button type="button" class="figure-frame" data-lightbox-src="images/headrest%20explodassembly.png" data-lightbox-caption="FSAE Headrest Assembly — Exploded View of Assembly" aria-label="Expand Exploded View of Assembly">
+                <img src="images/headrest%20explodassembly.png" alt="Exploded CAD view of FSAE headrest bracket and headrest insert mounted to tube chassis" width="1484" height="1212" loading="eager">
+                <span class="zoom-badge" aria-hidden="true">Inspect</span>
+              </button>
+              <figcaption>Exploded View of Assembly</figcaption>
+            </figure>
+
+            <figure class="tech-figure" style="--ar: 0.700;">
+              <button type="button" class="figure-frame" data-lightbox-src="images/headrest%20fea.png" data-lightbox-caption="FSAE Headrest Assembly — 900 N Static FEA (Min FOS: 1.28)" aria-label="Expand 900 N Static FEA">
+                <img src="images/headrest%20fea.png" alt="900 N static finite element analysis plot showing minimum factor of safety of 1.28" width="884" height="1262" loading="eager">
+                <span class="zoom-badge" aria-hidden="true">Inspect</span>
+              </button>
+              <figcaption>900 N Static FEA</figcaption>
+            </figure>
+
+            <figure class="tech-figure" style="--ar: 0.679;">
+              <button type="button" class="figure-frame" data-lightbox-src="images/manufactured%20headrest.jpg" data-lightbox-caption="FSAE Headrest Assembly — Manufactured 5052-H36 Aluminum Headrest (302 g)" aria-label="Expand Manufactured Headrest">
+                <img src="images/manufactured%20headrest.jpg" alt="Fabricated single-piece bent 5052-H36 aluminum headrest bracket held in hands" width="458" height="675" loading="eager">
+                <span class="zoom-badge" aria-hidden="true">Inspect</span>
+              </button>
+              <figcaption>Manufactured Headrest</figcaption>
+            </figure>
+          </div>
+
+          <div class="whr-grid">
+            <div class="whr-col">
+              <h3 class="whr-heading">What?</h3>
+              <ul class="whr-list">
+                <li>Design and fabricate <strong>5052-H36 aluminum</strong> headrest assembly for 2026 FSAE car</li>
+                <li>Own full lifecycle of <strong>SOLIDWORKS CAD</strong>, FEA, and fabrication</li>
+              </ul>
+            </div>
+            <div class="whr-col">
+              <h3 class="whr-heading">How?</h3>
+              <ul class="whr-list">
+                <li>Designed <strong>single-piece, bent bracket</strong> headrest for quick installation on frame</li>
+                <li>Iterated through <strong>12+ geometries</strong> via <strong>FEA</strong> to remove low-stress material for weight savings</li>
+              </ul>
+            </div>
+            <div class="whr-col">
+              <h3 class="whr-heading">Results</h3>
+              <ul class="whr-list">
+                <li>Multiple iterations in design, increasing <strong>FOS from 0.51 to 1.28</strong> at <strong>302 g</strong> total mass</li>
+                <li>Passed <strong>FSAE Michigan tech inspection</strong>; contributed to <strong>1st Place</strong> in Cost Event</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 02 -->
+      <article class="project-sheet" id="project-02" aria-labelledby="project-02-title">
+        <header class="project-banner">
+          <div class="project-banner-left">
+            <span class="sheet-index">02</span>
+            <h2 class="project-title" id="project-02-title">AUTONOMOUS DELIVERY ROVER</h2>
+          </div>
+          <p class="project-role">MCHE 1940 Design Studio</p>
+        </header>
+
+        <div class="project-body">
+          <div class="figure-row">
+            <figure class="tech-figure" style="--ar: 1.414;">
+              <button type="button" class="figure-frame" data-lightbox-src="images/rover%20exploded%20drawing.png" data-lightbox-caption="Autonomous Delivery Rover — Exploded View with BOM" aria-label="Expand Exploded View with BOM">
+                <img src="images/rover%20exploded%20drawing.png" alt="Exploded SOLIDWORKS engineering drawing of the autonomous delivery rover with full Bill of Materials table" width="1674" height="1184" loading="eager">
+                <span class="zoom-badge" aria-hidden="true">Inspect</span>
+              </button>
+              <figcaption>Exploded View with BOM</figcaption>
+            </figure>
+
+            <figure class="tech-figure" style="--ar: 1.333;">
+              <button type="button" class="figure-frame" data-lightbox-src="images/top%20down%20view%20rover.jpeg" data-lightbox-caption="Autonomous Delivery Rover — Final Assembly of Rover ($26.64)" aria-label="Expand Final Assembly of Rover">
+                <img src="images/top%20down%20view%20rover.jpeg" alt="Final assembled 3D-printed PLA autonomous delivery rover with fixed-tether crane and electronics" width="4284" height="3213" loading="eager">
+                <span class="zoom-badge" aria-hidden="true">Inspect</span>
+              </button>
+              <figcaption>Final Assembly of Rover</figcaption>
+            </figure>
+          </div>
+
+          <div class="whr-grid">
+            <div class="whr-col">
+              <h3 class="whr-heading">What?</h3>
+              <ul class="whr-list">
+                <li>Build a <strong>rover</strong> under a <strong>$125 budget</strong> to traverse carpet and score balls in different targets</li>
+                <li>Own the <strong>SOLIDWORKS CAD, assembly, and 3D printing</strong> on a <strong>5-person team</strong></li>
+              </ul>
+            </div>
+            <div class="whr-col">
+              <h3 class="whr-heading">How?</h3>
+              <ul class="whr-list">
+                <li>Controlled dual stepper motors with <strong>Arduino UNO</strong> and <strong>A4988 drivers</strong> for repeatable driving</li>
+                <li>Chose a <strong>fixed-tether crane</strong> to deliver balls into target boxes to cut cost and complexity</li>
+              </ul>
+            </div>
+            <div class="whr-col">
+              <h3 class="whr-heading">Results</h3>
+              <ul class="whr-list">
+                <li>Built final device for <strong>$26.64</strong> via <strong>PLA prototyping</strong></li>
+                <li>Won <strong>1st Place</strong> in class competition, scoring <strong>190/215</strong> possible points</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 03 -->
+      <article class="project-sheet" id="project-03" aria-labelledby="project-03-title">
+        <header class="project-banner">
+          <div class="project-banner-left">
+            <span class="sheet-index">03</span>
+            <h2 class="project-title" id="project-03-title">FSAE FIREWALL &amp; TUB INTEGRATION</h2>
+          </div>
+          <p class="project-role">UGA Motorsports <span class="sep" aria-hidden="true">|</span> Chassis Engineer</p>
+        </header>
+
+        <div class="project-body">
+          <div class="figure-row">
+            <figure class="tech-figure" style="--ar: 1.300;">
+              <button type="button" class="figure-frame" data-lightbox-src="images/labeled%20cockpit%20assembly.png" data-lightbox-caption="FSAE Firewall &amp; Tub Integration — Cockpit &amp; Firewall Packaging (CAD)" aria-label="Expand Cockpit and Firewall Packaging CAD">
+                <img src="images/labeled%20cockpit%20assembly.png" alt="Labeled CAD model of 2027 FSAE tube chassis showing floor closeout, firewall, seat floor, and component tub" width="1600" height="1231" loading="eager">
+                <span class="zoom-badge" aria-hidden="true">Inspect</span>
+              </button>
+              <figcaption>Cockpit &amp; Firewall Packaging (CAD)</figcaption>
+            </figure>
+
+            <figure class="tech-figure" style="--ar: 1.102;">
+              <button type="button" class="figure-frame" data-lightbox-src="images/labeled%20tub%20comp.png" data-lightbox-caption="FSAE Firewall &amp; Tub Integration — Component Tub Packaging (CAD)" aria-label="Expand Component Tub Packaging CAD">
+                <img src="images/labeled%20tub%20comp.png" alt="Labeled CAD view behind firewall showing fuel tank cell, battery, and air tank packaging inside component tub" width="1422" height="1290" loading="eager">
+                <span class="zoom-badge" aria-hidden="true">Inspect</span>
+              </button>
+              <figcaption>Component Tub Packaging (CAD)</figcaption>
+            </figure>
+          </div>
+
+          <div class="whr-grid">
+            <div class="whr-col">
+              <h3 class="whr-heading">What?</h3>
+              <ul class="whr-list">
+                <li>Redesign <strong>aluminum firewall</strong> and cockpit tub interface for <strong>2027 FSAE car</strong></li>
+                <li>Balance <strong>driver ergo</strong>, quick installation, and packaging of <strong>battery, air tank, and fuel tank cell</strong></li>
+              </ul>
+            </div>
+            <div class="whr-col">
+              <h3 class="whr-heading">How?</h3>
+              <ul class="whr-list">
+                <li>Coordinated with drivers and electrical team to clear packaging and ergo constraints</li>
+                <li>Evaluated <strong>quick-release hardware</strong> for ease of access to essential <strong>components</strong> behind firewall</li>
+              </ul>
+            </div>
+            <div class="whr-col">
+              <h3 class="whr-heading">Results</h3>
+              <ul class="whr-list">
+                <li>Cut projected removal time from <strong>2.5 minutes to 45 seconds</strong></li>
+                <li>Passed <strong>design review</strong> and <strong>released for fabrication</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 04 -->
+      <article class="project-sheet" id="project-04" aria-labelledby="project-04-title">
+        <header class="project-banner">
+          <div class="project-banner-left">
+            <span class="sheet-index">04</span>
+            <h2 class="project-title" id="project-04-title">AUXETIC SUSPENSION DROP LINK</h2>
+          </div>
+          <p class="project-role">UGAHacks CADathon Competition</p>
+        </header>
+
+        <div class="project-body">
+          <div class="figure-row">
+            <figure class="tech-figure" style="--ar: 0.845;">
+              <button type="button" class="figure-frame" data-lightbox-src="images/labeled%20aux%20assembly.png" data-lightbox-caption="Auxetic Suspension Drop Link — Assembly View" aria-label="Expand Assembly View">
+                <img src="images/labeled%20aux%20assembly.png" alt="Labeled CAD assembly showing MacPherson strut, auxetic drop link, and anti-roll bar packaging" width="1110" height="1314" loading="eager">
+                <span class="zoom-badge" aria-hidden="true">Inspect</span>
+              </button>
+              <figcaption>Assembly View</figcaption>
+            </figure>
+
+            <figure class="tech-figure" style="--ar: 0.969;">
+              <button type="button" class="figure-frame" data-lightbox-src="images/auxeticmech%20cross.png" data-lightbox-caption="Auxetic Suspension Drop Link — Mechanism Cross-Sections" aria-label="Expand Mechanism Cross-Sections">
+                <img src="images/auxeticmech%20cross.png" alt="Three cross-section CAD views of the counter-snapping auxetic drop-link mechanism" width="630" height="650" loading="eager">
+                <span class="zoom-badge" aria-hidden="true">Inspect</span>
+              </button>
+              <figcaption>Mechanism Cross-Sections</figcaption>
+            </figure>
+
+            <figure class="tech-figure" style="--ar: 1.546;">
+              <button type="button" class="figure-frame" data-lightbox-src="images/auxmech%20exploded%20drawing.png" data-lightbox-caption="Auxetic Suspension Drop Link — Exploded View of Auxetic Mechanism" aria-label="Expand Exploded View of Auxetic Mechanism">
+                <img src="images/auxmech%20exploded%20drawing.png" alt="Exploded SOLIDWORKS engineering drawing of the counter-snapping auxetic mechanism with parts list" width="1251" height="809" loading="eager">
+                <span class="zoom-badge" aria-hidden="true">Inspect</span>
+              </button>
+              <figcaption>Exploded View of Auxetic Mechanism</figcaption>
+            </figure>
+          </div>
+
+          <div class="whr-grid">
+            <div class="whr-col">
+              <h3 class="whr-heading">What?</h3>
+              <ul class="whr-list">
+                <li>Design a passive <strong>suspension drop link</strong> to dampen body roll and road vibrations</li>
+                <li>Build a <strong>suspension layout</strong> and CAD model on a 4-person team under a <strong>30-hour deadline</strong></li>
+              </ul>
+            </div>
+            <div class="whr-col">
+              <h3 class="whr-heading">How?</h3>
+              <ul class="whr-list">
+                <li>Modified a <strong>MacPherson strut</strong> layout to simplify packaging and kinematics</li>
+                <li>Integrated a <strong>counter-snapping auxetic mechanism</strong> into the anti-roll bar <strong>rod-end drop link</strong> to absorb tension loads</li>
+              </ul>
+            </div>
+            <div class="whr-col">
+              <h3 class="whr-heading">Results</h3>
+              <ul class="whr-list">
+                <li>Won <strong>1st Place, Best Automobile Design</strong> track at <strong>UGAHacks CADathon</strong></li>
+                <li>Delivered a <strong>SOLIDWORKS assembly</strong>, exploded BOM drawing, and presentation to competition judges</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-info">
+        <p class="footer-name">Darren Chen &mdash; B.S. Mechanical Engineering, University of Georgia</p>
+        <p class="footer-links">
+          <a href="mailto:darrenchen2007@gmail.com">darrenchen2007@gmail.com</a>
+          <span class="meta-divider" aria-hidden="true">|</span>
+          <a href="https://www.linkedin.com/in/darrenchen-" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span class="meta-divider" aria-hidden="true">|</span>
+          <a href="#top">Back to top</a>
+        </p>
+      </div>
+      <a href="Darren_Chen_Portfolio.pdf" download="Darren_Chen_Portfolio.pdf" target="_blank" rel="noopener noreferrer" class="btn-download btn-download-footer" id="footer-download-pdf-btn">
+        <svg class="icon-download" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+        <span>Download PDF</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- High-Res Figure Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <div class="lightbox-header">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close full-resolution preview">&times;</button>
+      </div>
+      <div class="lightbox-stage">
+        <img src="" alt="" id="lightbox-img">
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const lightboxClose = document.getElementById('lightbox-close');
+      const lightboxBackdrop = document.getElementById('lightbox-backdrop');
+      let lastTrigger = null;
+
+      function openLightbox(trigger) {
+        lastTrigger = trigger;
+        lightboxImg.src = trigger.dataset.lightboxSrc;
+        lightboxImg.alt = trigger.querySelector('img')?.alt || '';
+        lightboxCaption.textContent = trigger.dataset.lightboxCaption || '';
+        lightbox.hidden = false;
+        document.body.style.overflow = 'hidden';
+        lightboxClose.focus();
+      }
+
+      function closeLightbox() {
+        lightbox.hidden = true;
+        lightboxImg.src = '';
+        document.body.style.overflow = '';
+        if (lastTrigger) {
+          lastTrigger.focus();
+          lastTrigger = null;
+        }
+      }
+
+      document.querySelectorAll('[data-lightbox-src]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          openLightbox(btn);
+        });
+      });
+
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightboxBackdrop.addEventListener('click', closeLightbox);
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !lightbox.hidden) {
+          closeLightbox();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
